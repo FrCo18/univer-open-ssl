@@ -1,0 +1,9 @@
+services:
+  openssl-lab:
+    build: .
+    container_name: openssl-lab
+    working_dir: /work
+    volumes:
+      - ./:/work
+    stdin_open: true
+    tty: true

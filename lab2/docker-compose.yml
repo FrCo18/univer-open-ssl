@@ -1,0 +1,9 @@
+services:
+  openssl-lab:
+    build: .
+    container_name: openssl_hash_sign_cert_lab
+    working_dir: /lab
+    volumes:
+      - .:/lab
+    tty: true
+    stdin_open: true

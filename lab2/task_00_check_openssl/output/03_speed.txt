@@ -1,0 +1,15 @@
+version: 3.3.7
+built on: Thu Apr  9 22:19:57 2026 UTC
+options: bn(64,64)
+compiler: gcc -fPIC -pthread -Wa,--noexecstack -Os -fstack-clash-protection -Wformat -Werror=format-security -g -Os -fstack-clash-protection -Wformat -Werror=format-security -g -Wa,--noexecstack -DOPENSSL_USE_NODELETE -DOPENSSL_PIC -DOPENSSL_BUILDING_OPENSSL -DNDEBUG
+CPUINFO: OPENSSL_armcap=0x8fd
+The 'numbers' are in 1000s of bytes per second processed.
+type             16 bytes     64 bytes    256 bytes   1024 bytes   8192 bytes  16384 bytes
+sha256          186416.00k   627049.79k  1618672.64k  2677483.52k  3285417.98k  3346219.01k
+aes-256-cbc     873209.71k  1977006.02k  2182791.42k  2271347.71k  2276362.14k  2296840.19k
+                   sign    verify    encrypt   decrypt   sign/s verify/s  encr./s  decr./s
+rsa  2048 bits 0.000325s 0.000009s 0.000009s 0.000331s   3081.0 115192.0 114186.7   3022.0
+                               keygen    encaps    decaps keygens/s  encaps/s  decaps/s
+                    rsa2048 0.022391s 0.000009s 0.000326s      44.7  108284.8    3066.0
+                               keygen     signs    verify keygens/s    sign/s  verify/s
+                    rsa2048 0.024524s 0.000327s 0.000008s      40.8    3061.0  119804.0

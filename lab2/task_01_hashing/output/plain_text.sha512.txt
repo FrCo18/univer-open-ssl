@@ -1,0 +1,1 @@
+SHA2-512(/lab/samples/plain_text.txt)= f70dbfe980de5087f516c5416c68be7b7b4ac83ff44537d83ce3559297916a97d3493f19c7da55e9fe3bb62481da48cbceccb43ccc412fcbf05f8196c47b0ffb

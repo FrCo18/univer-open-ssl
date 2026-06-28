@@ -1,0 +1,5 @@
+subject=C=RU, ST=Kirovskaya, L=Kirov, O=Student Lab, OU=Information Security, CN=Nikita Borisov OpenSSL Lab, emailAddress=student@example.local
+issuer=C=RU, ST=Kirovskaya, L=Kirov, O=Student Lab, OU=Information Security, CN=Nikita Borisov OpenSSL Lab, emailAddress=student@example.local
+notBefore=Jun 20 17:32:56 2026 GMT
+notAfter=Jun 20 17:32:56 2027 GMT
+sha256 Fingerprint=10:B2:5F:49:28:A7:29:3C:E4:E2:44:58:52:58:9A:DA:B1:4A:25:06:BD:A7:F7:EB:79:DA:1F:52:AB:FA:E9:8C

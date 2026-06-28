@@ -1,0 +1,11 @@
+{
+  "lab": "OpenSSL",
+  "environment": "Docker on macOS",
+  "tasks": [
+    "symmetric",
+    "session-key",
+    "rsa",
+    "hybrid"
+  ],
+  "comment": "Учебный файл для шифрования"
+}

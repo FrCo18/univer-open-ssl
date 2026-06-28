@@ -1,0 +1,54 @@
+Certificate Request:
+    Data:
+        Version: 1 (0x0)
+        Subject: C=RU, ST=Kirovskaya, L=Kirov, O=Student Lab, OU=Information Security, CN=Nikita Borisov OpenSSL Lab, emailAddress=student@example.local
+        Subject Public Key Info:
+            Public Key Algorithm: rsaEncryption
+                Public-Key: (2048 bit)
+                Modulus:
+                    00:e2:73:4c:d4:40:e6:58:1a:c0:05:34:8f:ed:4b:
+                    5d:59:17:7e:94:ce:41:d7:81:f3:a9:8a:f8:c2:db:
+                    7a:58:63:64:ff:2d:c7:a6:59:90:9a:aa:09:af:09:
+                    0c:8d:cf:3f:e2:5d:39:35:b8:10:3e:3f:ea:3c:44:
+                    82:ab:56:9b:1b:90:30:35:a8:1b:76:9e:a7:8f:e6:
+                    32:68:09:6f:aa:2d:48:9a:74:80:0f:cb:87:12:b8:
+                    74:f3:77:d5:1a:53:68:e8:8f:d9:be:05:d0:84:7e:
+                    58:8a:30:5d:4b:3d:5b:3e:88:9d:a1:7a:e8:c3:61:
+                    82:f1:2f:0a:86:bb:fb:be:f0:03:35:10:f0:83:d4:
+                    d9:70:18:45:5f:f5:c6:de:11:37:e7:fb:a1:4d:e1:
+                    0e:05:4d:de:00:78:86:73:ac:26:26:70:55:f9:74:
+                    d3:fb:d0:e1:30:07:3f:5e:8f:6d:76:c3:46:7f:07:
+                    3b:b6:eb:9a:ec:6a:26:19:70:21:17:96:59:d1:aa:
+                    71:65:48:7b:b7:ae:1c:7e:7a:ee:52:6a:d4:0c:e1:
+                    99:2f:2d:17:8d:46:41:2d:b9:0d:7e:88:2e:c0:89:
+                    59:b6:f6:14:03:fb:3b:66:3b:31:e1:2b:d9:38:6e:
+                    35:86:fd:94:12:e6:d1:f2:cc:68:a1:dc:a0:1a:2b:
+                    e4:9d
+                Exponent: 65537 (0x10001)
+        Attributes:
+            Requested Extensions:
+                X509v3 Subject Alternative Name: 
+                    DNS:localhost, DNS:openssl-lab.local, IP Address:127.0.0.1
+                X509v3 Basic Constraints: 
+                    CA:FALSE
+                X509v3 Key Usage: 
+                    Digital Signature, Key Encipherment
+                X509v3 Extended Key Usage: 
+                    TLS Web Server Authentication, TLS Web Client Authentication
+    Signature Algorithm: sha256WithRSAEncryption
+    Signature Value:
+        cb:3a:db:b5:93:bd:ff:b1:73:25:64:e9:e6:8b:74:d5:1d:f7:
+        a9:d8:88:a6:69:b7:fe:c9:0b:44:a5:e7:9e:46:1c:e7:26:da:
+        b7:cc:46:e8:a4:3a:74:9e:79:a3:b6:37:82:34:85:57:b9:10:
+        94:9b:f1:55:e9:50:d5:26:77:2a:31:af:d6:3c:62:af:16:b3:
+        bc:d0:0f:06:ba:f9:76:44:63:67:0d:81:58:01:4f:fe:ad:9e:
+        2f:53:28:8f:ca:81:e8:79:ff:ec:1f:b0:65:87:ca:20:ed:6d:
+        81:ef:0c:87:05:87:13:bb:6f:c5:fe:e4:c2:da:59:cb:a6:a7:
+        02:4f:bf:ff:31:65:f5:b5:14:2d:68:5a:0a:67:88:80:15:ba:
+        01:3e:ca:9b:d4:d0:55:44:f5:02:ed:b6:ea:d6:f5:b1:ab:31:
+        83:e0:56:64:71:2d:5d:3e:10:da:dc:19:98:e3:3d:46:5d:6b:
+        ed:2b:40:b5:71:05:7b:5c:c0:6a:2f:c2:a9:f0:22:f9:ac:c0:
+        c3:62:eb:34:04:c6:64:8f:9d:58:58:70:a3:ac:e9:4b:d3:42:
+        e3:da:f7:48:3f:86:97:93:fd:4c:7b:93:f4:24:c9:5a:10:f5:
+        20:4a:9f:da:93:e6:4f:1c:b1:89:64:0a:c0:ba:ca:2b:36:d3:
+        67:81:a7:56

@@ -1,0 +1,8 @@
+Проверка оригинального файла:
+Verified OK
+
+Меняем файл после подписи...
+Проверка изменённого файла:
+Verification failure
+203D61A0FFFF0000:error:02000068:rsa routines:ossl_rsa_verify:bad signature:crypto/rsa/rsa_sign.c:425:
+203D61A0FFFF0000:error:1C880004:Provider routines:rsa_verify:RSA lib:providers/implementations/signature/rsa_sig.c:796:

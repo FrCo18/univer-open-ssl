@@ -1,0 +1,27 @@
+[ req ]
+default_bits       = 2048
+default_md         = sha256
+default_keyfile    = rootCA.key
+distinguished_name = req_distinguished_name
+req_extensions     = v3_req
+prompt             = no
+
+[ req_distinguished_name ]
+C  = RU
+ST = Kirovskaya
+L  = Kirov
+O  = Student Lab
+OU = Information Security
+CN = Nikita Borisov OpenSSL Lab
+emailAddress = student@example.local
+
+[ v3_req ]
+subjectAltName = @alt_names
+basicConstraints = CA:FALSE
+keyUsage = digitalSignature, keyEncipherment
+extendedKeyUsage = serverAuth, clientAuth
+
+[ alt_names ]
+DNS.1 = localhost
+DNS.2 = openssl-lab.local
+IP.1  = 127.0.0.1

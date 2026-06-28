@@ -1,0 +1,17 @@
+--- Полученные файлы ---
+total 24K
+-rw-r--r-- 1 root root  82 Jun 20 17:32 algorithm_info.txt
+-rw-r--r-- 1 root root 256 Jun 20 17:32 plain_text.sha256.signature.bin
+-rw-r--r-- 1 root root  81 Jun 20 17:32 plain_text.sha256.txt
+-rw-r--r-- 1 root root 256 Jun 20 17:32 plain_text.signature.bin
+-rw-r--r-- 1 root root 427 Jun 20 17:32 plain_text.txt
+-rw-r--r-- 1 root root 451 Jun 20 17:32 public.pem
+
+--- Проверка целостности: пересчёт SHA-256 и сравнение с полученным хэшем ---
+Хэш совпал: файл не изменён
+
+--- Проверка подписи исходного файла ---
+Verified OK
+
+--- Проверка подписи файла с контрольной суммой ---
+Verified OK

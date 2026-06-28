@@ -1,0 +1,1 @@
+MD5(/lab/samples/plain_text.txt)= 92a50cb04293f0660c99060577337ced

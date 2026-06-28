@@ -1,0 +1,22 @@
+Исходные файлы:
+-rw-r--r-- 1 root root  28 Jun 20 17:29 /lab/samples/binary_sample.bin
+-rw-r--r-- 1 root root 427 Jun 20 17:29 /lab/samples/plain_text.txt
+-rw-r--r-- 1 root root  49 Jun 20 17:29 /lab/samples/table.csv
+
+--- SHA-256 обычный вывод ---
+SHA2-256(/lab/samples/plain_text.txt)= 90b24aa376bd497ab695777a532c59923a0b324525489e448b85506e40579f0f
+
+--- SHA-256 с двоеточиями по байтам (-c) ---
+SHA2-256(/lab/samples/plain_text.txt)= 90:b2:4a:a3:76:bd:49:7a:b6:95:77:7a:53:2c:59:92:3a:0b:32:45:25:48:9e:44:8b:85:50:6e:40:57:9f:0f
+
+--- SHA-512 ---
+SHA2-512(/lab/samples/plain_text.txt)= f70dbfe980de5087f516c5416c68be7b7b4ac83ff44537d83ce3559297916a97d3493f19c7da55e9fe3bb62481da48cbceccb43ccc412fcbf05f8196c47b0ffb
+
+--- MD5, только для сравнения в учебной работе ---
+MD5(/lab/samples/plain_text.txt)= 92a50cb04293f0660c99060577337ced
+
+--- RIPEMD-160 ---
+RIPEMD-160(/lab/samples/table.csv)= 63cef247ef7a58a0b095dd66b9ad3556db36e48b
+
+--- SHA-256 бинарного файла ---
+SHA2-256(/lab/samples/binary_sample.bin)= 310c9b30a334920c68a3e756fcd102f86605448b292317fc3bd82d174115972d

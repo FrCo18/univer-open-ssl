@@ -1,0 +1,62 @@
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number:
+            5d:cb:39:c1:3c:61:b4:1b:a1:cb:53:97:4f:5d:c6:6c:3c:45:c3:13
+        Signature Algorithm: sha256WithRSAEncryption
+        Issuer: C=RU, ST=Kirovskaya, L=Kirov, O=Student Lab, OU=Information Security, CN=Nikita Borisov OpenSSL Lab, emailAddress=student@example.local
+        Validity
+            Not Before: Jun 20 17:32:56 2026 GMT
+            Not After : Jun 20 17:32:56 2027 GMT
+        Subject: C=RU, ST=Kirovskaya, L=Kirov, O=Student Lab, OU=Information Security, CN=Nikita Borisov OpenSSL Lab, emailAddress=student@example.local
+        Subject Public Key Info:
+            Public Key Algorithm: rsaEncryption
+                Public-Key: (2048 bit)
+                Modulus:
+                    00:e2:73:4c:d4:40:e6:58:1a:c0:05:34:8f:ed:4b:
+                    5d:59:17:7e:94:ce:41:d7:81:f3:a9:8a:f8:c2:db:
+                    7a:58:63:64:ff:2d:c7:a6:59:90:9a:aa:09:af:09:
+                    0c:8d:cf:3f:e2:5d:39:35:b8:10:3e:3f:ea:3c:44:
+                    82:ab:56:9b:1b:90:30:35:a8:1b:76:9e:a7:8f:e6:
+                    32:68:09:6f:aa:2d:48:9a:74:80:0f:cb:87:12:b8:
+                    74:f3:77:d5:1a:53:68:e8:8f:d9:be:05:d0:84:7e:
+                    58:8a:30:5d:4b:3d:5b:3e:88:9d:a1:7a:e8:c3:61:
+                    82:f1:2f:0a:86:bb:fb:be:f0:03:35:10:f0:83:d4:
+                    d9:70:18:45:5f:f5:c6:de:11:37:e7:fb:a1:4d:e1:
+                    0e:05:4d:de:00:78:86:73:ac:26:26:70:55:f9:74:
+                    d3:fb:d0:e1:30:07:3f:5e:8f:6d:76:c3:46:7f:07:
+                    3b:b6:eb:9a:ec:6a:26:19:70:21:17:96:59:d1:aa:
+                    71:65:48:7b:b7:ae:1c:7e:7a:ee:52:6a:d4:0c:e1:
+                    99:2f:2d:17:8d:46:41:2d:b9:0d:7e:88:2e:c0:89:
+                    59:b6:f6:14:03:fb:3b:66:3b:31:e1:2b:d9:38:6e:
+                    35:86:fd:94:12:e6:d1:f2:cc:68:a1:dc:a0:1a:2b:
+                    e4:9d
+                Exponent: 65537 (0x10001)
+        X509v3 extensions:
+            X509v3 Subject Alternative Name: 
+                DNS:localhost, DNS:openssl-lab.local, IP Address:127.0.0.1
+            X509v3 Basic Constraints: 
+                CA:FALSE
+            X509v3 Key Usage: 
+                Digital Signature, Key Encipherment
+            X509v3 Extended Key Usage: 
+                TLS Web Server Authentication, TLS Web Client Authentication
+            X509v3 Subject Key Identifier: 
+                BD:B6:77:87:29:A4:BE:B0:ED:C5:47:04:92:AB:1A:A3:77:A2:E4:14
+    Signature Algorithm: sha256WithRSAEncryption
+    Signature Value:
+        25:bd:7c:0d:f5:d2:1a:b4:96:3c:c8:a0:19:75:01:49:bf:ca:
+        19:68:c7:e9:44:ca:f0:08:78:e3:60:8c:74:57:5c:66:c6:6a:
+        6e:4a:33:93:79:2c:59:bd:c5:6b:19:e5:42:61:31:a8:ee:d5:
+        58:25:d4:ba:2e:8a:42:4d:17:89:66:04:27:df:20:97:b6:86:
+        e8:61:a4:a4:e8:f8:bb:e1:f9:c2:70:99:89:bd:04:11:76:4f:
+        c3:af:04:08:f8:6a:8c:0a:9d:6b:d3:cb:79:ca:02:69:4b:b7:
+        43:4f:26:cd:95:65:47:2e:9d:66:6b:ed:ca:fc:2e:a9:a6:53:
+        f6:cf:8a:d0:8e:ad:6a:33:5e:1f:69:fc:22:2e:c6:b2:4b:d8:
+        26:6a:46:83:5a:a5:b7:76:c7:48:92:e3:89:ae:5c:21:12:54:
+        fb:60:f7:5c:d6:57:01:37:14:9a:a7:30:0e:ab:04:3c:ed:ae:
+        a8:3b:d1:4f:9e:a1:d7:48:34:1e:5c:e0:3a:b1:ef:bd:50:6a:
+        be:25:aa:a1:e3:af:2c:ec:81:68:b0:95:f6:4b:67:7b:52:1b:
+        a3:61:5b:b8:fe:81:11:bf:30:2e:aa:de:85:95:22:d0:b0:5b:
+        2b:e4:9d:e6:1b:fc:83:f2:e0:bd:73:45:92:a8:57:bf:d6:df:
+        24:64:2c:24
